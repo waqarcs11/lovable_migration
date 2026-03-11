@@ -1,0 +1,31 @@
+# Content Security Policy and Security Headers
+/*
+  # Content Security Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: wss:; frame-src 'none'; object-src 'none'; base-uri 'self';
+  
+  # X-Frame-Options (removed DENY to allow iframe embedding)
+  # X-Frame-Options: DENY
+  
+  # X-Content-Type-Options
+  X-Content-Type-Options: nosniff
+  
+  # X-XSS-Protection
+  X-XSS-Protection: 1; mode=block
+  
+  # Referrer Policy
+  Referrer-Policy: strict-origin-when-cross-origin
+  
+  # Permissions Policy
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=(), vr=(), accelerometer=(), gyroscope=(), magnetometer=(), midi=()
+  
+  # Strict Transport Security (HTTPS only)
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  
+  # Cross-Origin Embedder Policy
+  Cross-Origin-Embedder-Policy: require-corp
+  
+  # Cross-Origin Opener Policy
+  Cross-Origin-Opener-Policy: same-origin
+  
+  # Cross-Origin Resource Policy
+  Cross-Origin-Resource-Policy: same-origin

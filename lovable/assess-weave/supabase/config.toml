@@ -1,0 +1,78 @@
+project_id = "nmmnaotxlfyenvvycncg"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+port = 54324
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://nmmnaotxlfyenvvycncg.supabase.co/auth/v1/callback"]
+jwt_expiry = 3600
+refresh_token_rotation_enabled = true
+security_refresh_token_reuse_interval = 10
+enable_signup = true
+enable_anonymous_sign_ins = false
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = false
+
+[functions]
+import_map = "./supabase/functions/import_map.json"
+
+[functions.jira-oauth]
+verify_jwt = false
+
+[functions.jira-sync]
+verify_jwt = true
+
+[functions.jira-token-refresh]
+verify_jwt = true
+
+[functions.github-sync]
+verify_jwt = true
+
+[functions.secure-signup]
+verify_jwt = false
+
+[functions.password-reset]
+verify_jwt = false
+
+[functions.send-customerio-email]
+verify_jwt = false
+
+[functions.initiative-ai-suggest]
+verify_jwt = false
+
+[functions.survey-ai-generate]
+verify_jwt = false
+
+[functions.survey-submit]
+verify_jwt = false
+
+[functions.survey-ai-content]
+verify_jwt = false
+
+[functions.survey-ai-summarize]
+verify_jwt = false
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.check-subscription]
+verify_jwt = false
+
+[functions.customer-portal]
+verify_jwt = false
+
+[functions.stytch-auth]
+verify_jwt = false
+
+[functions.metrics-ai-parse]
+verify_jwt = false

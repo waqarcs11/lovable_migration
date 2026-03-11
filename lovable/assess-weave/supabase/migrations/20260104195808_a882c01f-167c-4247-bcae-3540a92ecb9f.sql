@@ -1,0 +1,1 @@
+UPDATE playbooks SET status = 'coming-soon', updated_at = now() WHERE id IN ('954bf9f7-2ad9-4b8f-8ee7-1cfe75198293', '48a51095-5ce9-40c8-b019-5183817a4d8b');
